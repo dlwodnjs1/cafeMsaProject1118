@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="delegatedBuild" value="false" />
+        <option name="testRunner" value="PLATFORM" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$/CafeMsaProject" />
+        <option name="gradleJvm" value="17 (2)" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$/CafeMsaProject" />
+            <option value="$PROJECT_DIR$/CafeMsaProject/auth-service" />
+            <option value="$PROJECT_DIR$/CafeMsaProject/bookmark-service" />
+            <option value="$PROJECT_DIR$/CafeMsaProject/cart-service" />
+            <option value="$PROJECT_DIR$/CafeMsaProject/customer-service" />
+            <option value="$PROJECT_DIR$/CafeMsaProject/eureka-server" />
+            <option value="$PROJECT_DIR$/CafeMsaProject/gateway-service" />
+            <option value="$PROJECT_DIR$/CafeMsaProject/order-cart-service" />
+            <option value="$PROJECT_DIR$/CafeMsaProject/order-orderlist-service" />
+            <option value="$PROJECT_DIR$/CafeMsaProject/order-product-service" />
+            <option value="$PROJECT_DIR$/CafeMsaProject/order-service" />
+            <option value="$PROJECT_DIR$/CafeMsaProject/product-service" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>
